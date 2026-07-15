@@ -39,9 +39,6 @@ Currently expanding into blockchain infrastructure and smart contract developmen
     *   Designed and maintained the application deployment architecture, including Nginx configuration, reverse proxy management, deployment automation scripts, and CI/CD pipelines with Jenkins.
     *   Took ownership of the full service lifecycle, from application development and infrastructure configuration to production deployment and operational support.
 
-*   **Full-Stack Contractor (SI Industry)** | *4+ Years*
-    *   Delivered enterprise-grade web and mobile applications for multiple institutional clients, taking ownership of the entire development lifecycle from database design and backend implementation to frontend development and production deployment.
-
 ---
 
 ## ⚡ GitHub GitOps & Stats
