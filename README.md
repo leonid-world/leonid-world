@@ -1,20 +1,18 @@
 # Hi, I'm Leonid 👋
 
-I'm a full-stack developer based in Seoul, South Korea. I've worked on rewards and settlement systems, mostly with **Java**, **Spring Boot**, and **Vue.js**.
+I'm a full-stack engineer based in Seoul, South Korea. Over the past several years, I've led frontend development, built backend services, and operated rewards and settlement systems in production. I work primarily with **Java**, **Spring Boot**, and **Vue.js**.
 
 ## Ethereum and Avalanche
 
-> My backend just got a transaction receipt. When is it safe to mark the payment as settled?
+My background in settlement systems shapes how I look at blockchain architecture. I'm particularly interested in how **Ethereum** and **Avalanche's C-Chain** pair EVM execution with different consensus protocols, and how those choices affect finality and fault tolerance.
 
-That's one of the questions I'm exploring as I learn how transaction finality works on Ethereum and Avalanche's C-Chain. I'm especially curious about what an application can verify through JSON-RPC.
+## Open source
 
-## Getting to know Besu
+I've contributed to [Besu](https://github.com/besu-eth/besu), an Ethereum execution client written in Java.
 
-Since I work with Java, [Besu](https://github.com/besu-eth/besu) felt like a natural place to start learning how an Ethereum execution client validates transactions.
+In [Besu #12053](https://github.com/besu-eth/besu/pull/12053), I corrected how the client validates transaction senders across the Prague upgrade and added regression tests for both the Cancun and Prague rules.
 
-In [my first pull request](https://github.com/besu-eth/besu/pull/12053), I fixed a sender validation check that applied an EIP-7702 rule before it took effect. I added regression tests for both sides of the Prague upgrade.
-
-I'm still learning my way around the codebase, and I'd love to keep contributing to Besu.
+I want to keep contributing to Besu as Ethereum's execution layer evolves.
 
 ---
 
