@@ -11,3 +11,7 @@ public final class Leonid {
 ```
 
 `Currently reading` — [Besu](https://github.com/besu-eth/besu)
+
+```bash
+git commit -m "and yet, we ball"
+```
